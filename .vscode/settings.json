@@ -1,0 +1,7 @@
+{
+  "editor.fontSize": 18,
+  "editor.lineHeight": 28,
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+  "editor.bracketPairColorization.enabled": true
+}
